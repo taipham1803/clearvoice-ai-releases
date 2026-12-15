@@ -278,3 +278,8 @@ footer .legal{width:100%}
   .card.wide{grid-column:auto}
   .lead{font-size:18px}
 }
+
+/* 16:9 demo film */
+.watch{max-width:960px;margin:32px auto 0;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.08);
+  box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 1px rgba(46,230,197,.08);background:#070A0E}
+.watch video{display:block;width:100%;aspect-ratio:16/9;background:#070A0E}
