@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taipham1803.github.io/clearvoice-ai-releases/sitemap.xml

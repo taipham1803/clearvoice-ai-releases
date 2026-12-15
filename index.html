@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ClearVoice AI — remove background noise from audio &amp; video, on-device</title>
+<meta name="description" content="ClearVoice AI removes background noise from recordings and videos and separates voice from music — 100% on your iPhone or iPad. Your audio never leaves your device.">
+<link rel="canonical" href="https://taipham1803.github.io/clearvoice-ai-releases/">
+<meta name="theme-color" content="#0B0F14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F5F8FB" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearVoice AI">
+<meta property="og:title" content="ClearVoice AI — studio-clean audio, on-device">
+<meta property="og:description" content="Remove background noise from recordings and videos and split voice from music. 100% on-device for iPhone and iPad.">
+<meta property="og:url" content="https://taipham1803.github.io/clearvoice-ai-releases/">
+<meta property="og:image" content="https://taipham1803.github.io/clearvoice-ai-releases/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClearVoice AI: a noisy waveform becoming a clean voice waveform">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ClearVoice AI — studio-clean audio, on-device">
+<meta name="twitter:description" content="Remove background noise and split voice from music, 100% on your iPhone or iPad.">
+<meta name="twitter:image" content="https://taipham1803.github.io/clearvoice-ai-releases/assets/og.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ClearVoice AI","operatingSystem":"iOS 18, iPadOS 18","applicationCategory":"MultimediaApplication","description":"On-device AI noise reduction and voice/music separation for audio and video.","author":{"@type":"Person","name":"Tai Pham"},"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Pro Yearly","price":"9.99","priceCurrency":"USD"},{"@type":"Offer","name":"Pro Lifetime","price":"14.99","priceCurrency":"USD"}]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Primary"><div class="wrap">
+  <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="30" height="30">ClearVoice AI</a>
+  <div class="links">
+    <a href="#demo">Listen</a><a href="#features">Features</a><a href="#models">Models</a><a href="#pricing">Pricing</a><a href="guide/">Guide</a><a href="#faq">FAQ</a>
+    <a class="btn sm" href="#app-store">Download</a>
+  </div>
+</div></nav>
+
+<main id="main">
+<header class="hero">
+  <div class="gridbg" aria-hidden="true"></div>
+  <div class="wrap top">
+    <div>
+      <span class="eyebrow"><i aria-hidden="true"></i>On-device AI · iPhone &amp; iPad</span>
+      <h1>Hear the voice.<br><em>Lose the noise.</em></h1>
+      <p class="lead">ClearVoice AI removes wind, traffic, hum and fans from your recordings and videos — and separates voice from music. Every sample is processed on your iPhone or iPad. Nothing is uploaded.</p>
+      <div class="cta" id="download">
+        <a class="appstore" href="#app-store" aria-label="Download ClearVoice AI on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <a class="btn ghost" href="#demo">Hear the difference ↓</a>
+      </div>
+      <div class="meta"><span>100% on-device</span><span>No account</span><span>Audio &amp; video</span><span>iOS 18+</span></div>
+    </div>
+    <div style="position:relative;justify-self:center">
+      <div class="device" id="heroDevice">
+        <div class="screen">
+          <div class="island" aria-hidden="true"></div>
+          <video id="heroVideo" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="ClearVoice AI cleaning a noisy recording: the waveform becomes clean"></video>
+          <canvas id="heroCanvas" role="img" aria-label="Animated waveform morphing from noisy to clean"></canvas>
+        </div>
+      </div>
+      <div class="hero-readout glass" aria-hidden="true"><b class="mono" id="heroDb">−18.4 dB</b><span>noise removed</span></div>
+    </div>
+  </div>
+  <div class="wrap"><div class="stats">
+    <div class="stat reveal"><b>0 bytes</b><span>of your audio uploaded</span></div>
+    <div class="stat reveal"><b>5</b><span>AI models to compare</span></div>
+    <div class="stat reveal"><b>2 stems</b><span>voice · music splitter</span></div>
+    <div class="stat reveal"><b>M4A · WAV · FLAC</b><span>or video with clean audio</span></div>
+  </div></div>
+</header>
+
+<section id="demo" class="alt"><div class="wrap">
+  <div class="center">
+    <p class="kicker reveal">Before / after</p>
+    <h2 class="reveal">Press play. Flip the switch.</h2>
+    <p class="sub reveal">One recording, two versions. Toggle between the original and the ClearVoice result while it plays — exactly how the press-and-hold compare works in the app.</p>
+  </div>
+  <div class="demo reveal" id="demoBox">
+    <div class="controls">
+      <button class="play" id="demoPlay" type="button" aria-label="Play sample">
+        <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
+        <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>
+      </button>
+      <div class="seg" role="group" aria-label="Choose version">
+        <button type="button" id="segNoisy" aria-pressed="true">Original</button>
+        <button type="button" id="segClean" class="clean" aria-pressed="false">ClearVoice</button>
+      </div>
+    </div>
+    <div>
+      <div class="scope"><canvas id="demoScope" aria-hidden="true"></canvas></div>
+      <div class="hud" aria-live="polite">
+        <span>Now playing: <b id="demoNow">Original</b></span>
+        <span>Model: <b>Studio Voice</b></span>
+        <span>Preset: <b>Recommended</b></span>
+        <span class="mono" id="demoTime">0:00</span>
+      </div>
+      <p class="demo-missing">Audio samples are on their way — in the meantime, the waveform above shows what ClearVoice does: it keeps the voice and removes the hiss underneath.</p>
+    </div>
+    <audio id="aNoisy" src="assets/demo-noisy.m4a" preload="metadata" loop></audio>
+    <audio id="aClean" src="assets/demo-clean.m4a" preload="metadata" loop></audio>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <p class="kicker reveal">Features</p>
+  <h2 class="reveal">A lab-grade cleanup tool<br>that fits in your pocket.</h2>
+  <p class="sub reveal">Built for interviews, podcasts, lectures, voice memos, vlogs and anything recorded somewhere less than perfect.</p>
+  <div class="features">
+    <div class="card wide reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 12h2l2-6 3 12 3-9 2 6 2-3h4"/></svg></div>
+      <h3>Presets plus fine control</h3>
+      <p>Start with <b>Gentle</b>, <b>Recommended</b> or <b>Strong</b>, then dial in the exact amount with the strength slider. Press and hold to hear the original, let go for the cleaned version. An on-screen estimate shows how much noise was removed, in dB.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic ind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h6"/><path d="M17 14v6M14 17h6"/></svg></div>
+      <h3>Import from anywhere</h3>
+      <p>Videos from Photos, files from the Files app, the share sheet from any app, or a URL. Or record directly with the built-in recorder.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/></svg></div>
+      <h3>Voice / Music splitter</h3>
+      <p>Separate a recording into two stems — voice and music/background — and export either one.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic ind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4-2.5z" fill="currentColor"/></svg></div>
+      <h3>Video in, clean video out</h3>
+      <p>Clean the audio of a video and export the same video with the new soundtrack — ready for Photos or social.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 4v16M18 4v16M6 9h12M6 15h12"/></svg></div>
+      <h3>Trim &amp; gain</h3>
+      <p>Cut the start and end, adjust loudness, and use <b>Clean Again</b> for a second pass on tough material.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic ind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+      <h3>Export M4A, WAV, FLAC</h3>
+      <p>Compact AAC for sharing, or lossless WAV and FLAC for editing in your DAW.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg></div>
+      <h3>Library</h3>
+      <p>Every original and cleaned file in one place — rename, replay, re-export or delete.</p>
+    </div>
+    <div class="card reveal">
+      <div class="ic ind"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></div>
+      <h3>In-app guide</h3>
+      <p>Short, practical tips for every feature, right where you need them. Also <a href="guide/">online</a>.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap">
+  <p class="kicker reveal">How it works</p>
+  <h2 class="reveal">Three steps. Seconds, not sessions.</h2>
+  <p class="sub reveal">No plug-ins, no waveform surgery, no learning curve.</p>
+  <div class="steps">
+    <div class="step reveal"><span class="n">01 · IMPORT</span><h3>Bring in your audio or video</h3><p>Pick a video from Photos, a file from Files, share from another app, paste a URL — or hit record.</p>
+      <svg class="trace" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" stroke-opacity=".6" points="0,28 10,14 18,40 26,8 34,46 42,18 50,36 58,6 66,50 74,22 82,34 90,10 98,44 106,20 114,38 122,12 130,42 138,16 146,40 154,8 162,48 170,24 178,32 186,12 194,44 202,18 210,36 218,6 226,50 234,20 242,38 250,14 258,42 266,22 274,34 282,10 290,46 300,28"/></svg></div>
+    <div class="step reveal"><span class="n">02 · CLEAN</span><h3>Choose a preset and a model</h3><p>Recommended works for most clips. Hold to compare, adjust strength, or try another model for a different character.</p>
+      <svg class="trace" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="currentColor" stroke-width="1.5" stroke-opacity=".8" points="0,28 14,22 22,34 32,18 42,38 52,24 62,30 72,20 82,36 92,26 102,28 112,22 122,33 132,25 142,30 152,27 162,29 172,24 182,32 192,26 202,30 212,27 222,29 232,28 242,28 252,28 262,28 272,28 286,28 300,28"/></svg></div>
+    <div class="step reveal"><span class="n">03 · EXPORT</span><h3>Save or share the result</h3><p>Export M4A, WAV or FLAC — or the original video with its cleaned soundtrack. It's also kept in your Library.</p>
+      <svg class="trace" viewBox="0 0 300 56" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M0 28 C 20 28, 25 10, 45 10 S 70 46, 90 46 S 115 14, 135 14 S 160 40, 180 40 S 205 18, 225 18 S 250 34, 270 34 S 290 28, 300 28"/></svg></div>
+  </div>
+</div></section>
+
+<section id="privacy"><div class="wrap privacy">
+  <div>
+    <p class="kicker reveal">Privacy-first</p>
+    <h2 class="reveal">Your recordings never leave your device.</h2>
+    <p class="sub reveal" style="margin-bottom:0">Interviews, therapy notes, family videos, unreleased tracks — they're yours. ClearVoice runs its neural networks on the iPhone or iPad you're holding, so there is no server to upload to in the first place.</p>
+    <ul class="checks reveal">
+      <li><b>Processed on-device.</b> <span>Noise reduction and voice separation run locally on Apple silicon.</span></li>
+      <li><b>No account.</b> <span>No sign-up, no email, no cloud library.</span></li>
+      <li><b>Works offline.</b> <span>Once a model is downloaded, airplane mode is fine.</span></li>
+      <li><b>You stay in control.</b> <span>Files live in the app's private storage until you delete them.</span></li>
+    </ul>
+    <p class="reveal" style="margin-top:18px"><a href="privacy/">Read the full privacy policy →</a></p>
+  </div>
+  <div class="vault reveal gridbg" aria-hidden="true">
+    <svg viewBox="0 0 320 320" fill="none">
+      <rect x="85" y="30" width="150" height="260" rx="28" stroke="currentColor" stroke-opacity=".25" stroke-width="2" style="color:var(--fg)"/>
+      <rect x="135" y="44" width="50" height="12" rx="6" fill="currentColor" fill-opacity=".25" style="color:var(--fg)"/>
+      <path d="M160 100 l42 16 v32 c0 30-18 50-42 60 c-24-10-42-30-42-60 v-32z" stroke="#2EE6C5" stroke-width="2.5" fill="rgba(46,230,197,.08)"/>
+      <path d="M136 148 h6 l5-12 6 26 6-34 6 30 5-16 5 6 h11" stroke="#2EE6C5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="160" cy="160" r="128" stroke="#6C7BFF" stroke-opacity=".35" stroke-dasharray="3 7"/>
+      <path d="M268 64 l-24 24 M244 64 l24 24" stroke="#8A96A8" stroke-width="2" stroke-linecap="round"/>
+      <path d="M262 52 c10 0 18 8 18 18 M256 40 c18 0 30 12 30 30" stroke="#8A96A8" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+      <text x="160" y="312" text-anchor="middle" font-family="ui-monospace,Menlo,monospace" font-size="11" letter-spacing="2" fill="#8A96A8">ON-DEVICE · 0 B SENT</text>
+    </svg>
+  </div>
+</div></section>
+
+<section id="models" class="alt"><div class="wrap">
+  <p class="kicker reveal">Model manager</p>
+  <h2 class="reveal">Four AI models. Pick the one that sounds right.</h2>
+  <p class="sub reveal">Different recordings need different tools. Download the models you want, run the same clip through each, and compare. Delete any model to free up space.</p>
+  <div class="models">
+    <div class="model reveal"><div class="top"><h3>Quick Clean</h3><span class="chip free">Free</span></div><p>Fast and light. Great for voice memos, calls and everyday speech.</p>
+      <div class="meter"><span>Speed</span><i style="--v:95%"></i><span>Depth</span><i style="--v:55%"></i></div></div>
+    <div class="model reveal"><div class="top"><h3>Studio Voice</h3><span class="chip pro">Pro</span></div><p>Full-band, natural-sounding speech for podcasts, interviews and voice-over.</p>
+      <div class="meter"><span>Speed</span><i style="--v:70%"></i><span>Depth</span><i style="--v:82%"></i></div></div>
+    <div class="model reveal"><div class="top"><h3>Soft Clean</h3><span class="chip pro">Pro</span></div><p>Gentle reduction for light background noise. Keeps the room natural.</p>
+      <div class="meter"><span>Speed</span><i style="--v:95%"></i><span>Depth</span><i style="--v:45%"></i></div></div>
+    <div class="model reveal"><div class="top"><h3>Voice Splitter</h3><span class="chip pro">Pro</span></div><p>Separates vocals from music and background into two clean stems.</p>
+      <div class="meter"><span>Speed</span><i style="--v:45%"></i><span>Stems</span><i style="--v:100%"></i></div></div>
+  </div>
+  <p class="note reveal">Models download once (from Hugging Face or GitHub) and then run offline. The free plan includes one model; Pro unlocks the full lineup, including new models as they're added. Meters are relative and indicative.</p>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <p class="kicker reveal">Made for iPhone and iPad</p>
+  <h2 class="reveal">Clean on the go. Edit on the big screen.</h2>
+  <p class="sub reveal">A focused, dark, instrument-style interface that puts the waveform first, with a two-column layout on iPad.</p>
+  <p class="screens-label">iPhone</p>
+  <div class="screens" tabindex="0" aria-label="iPhone screenshots, scrollable">
+    <figure><div class="shot ph"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><polyline fill="none" stroke="currentColor" stroke-width="1" points="0,15 8,6 14,24 20,9 28,21 36,13 44,17 52,14 60,16 70,15 100,15"/></svg><b>Clean</b><span>Presets &amp; strength</span></div><img src="assets/screens/iphone-1.jpg" alt="iPhone: a clip ready to clean, with Gentle, Recommended and Strong presets and the AI model picker" loading="lazy"></div><figcaption>Clean with one tap</figcaption></figure>
+    <figure><div class="shot ph"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><polyline fill="none" stroke="currentColor" stroke-width="1" points="0,15 6,4 12,26 18,8 24,22 30,6 36,24 42,15 100,15"/></svg><b>Compare</b><span>Press &amp; hold</span></div><img src="assets/screens/iphone-2.jpg" alt="iPhone: result with a −31 dB noise estimate, a two-layer waveform and the hold-to-compare button" loading="lazy"></div><figcaption>Hold to compare</figcaption></figure>
+    <figure><div class="shot ph"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><polyline fill="none" stroke="currentColor" stroke-width="1" points="0,10 20,8 40,12 60,9 80,11 100,10"/><polyline fill="none" stroke="currentColor" stroke-width="1" stroke-opacity=".5" points="0,22 20,20 40,24 60,19 80,23 100,21"/></svg><b>Split</b><span>Voice · Music</span></div><img src="assets/screens/iphone-3.jpg" alt="iPhone: voice and music separated into two tracks with their own volume and mute" loading="lazy"></div><figcaption>Split voice &amp; music</figcaption></figure>
+    <figure><div class="shot ph"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><rect x="5" y="5" width="90" height="5" rx="2" fill="currentColor" fill-opacity=".4"/><rect x="5" y="14" width="70" height="5" rx="2" fill="currentColor" fill-opacity=".3"/><rect x="5" y="23" width="80" height="5" rx="2" fill="currentColor" fill-opacity=".2"/></svg><b>Models</b><span>Download &amp; compare</span></div><img src="assets/screens/iphone-4.jpg" alt="iPhone: AI models screen with speed and quality for each model" loading="lazy"></div><figcaption>Choose your model</figcaption></figure>
+    <figure><div class="shot ph"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><path fill="none" stroke="currentColor" stroke-width="1" d="M50 4v16M42 13l8 8 8-8M20 26h60"/></svg><b>Record</b><span>Live levels</span></div><img src="assets/screens/iphone-5.jpg" alt="iPhone: built-in recorder with the Clean right after recording switch" loading="lazy"></div><figcaption>Record, then clean</figcaption></figure>
+  </div>
+  <p class="screens-label">iPad</p>
+  <div class="screens" tabindex="0" aria-label="iPad screenshots, scrollable">
+    <figure><div class="shot pad"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><polyline fill="none" stroke="currentColor" stroke-width=".8" points="0,15 5,5 9,25 13,8 17,22 21,10 25,20 30,14 40,16 50,15 100,15"/></svg><b>iPad · Editor</b><span>Waveform and controls side by side</span></div><img src="assets/screens/ipad-1.jpg" alt="iPad: result with a large waveform beside strength, volume and trim controls" loading="lazy"></div><figcaption>Editor</figcaption></figure>
+    <figure><div class="shot pad"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><rect x="4" y="4" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width=".8"/><rect x="36" y="4" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width=".8"/><rect x="68" y="4" width="28" height="22" rx="3" fill="none" stroke="currentColor" stroke-width=".8"/></svg><b>iPad · Set up</b><span>Preview and settings side by side</span></div><img src="assets/screens/ipad-2.jpg" alt="iPad: original waveform beside cleaning presets and the model picker" loading="lazy"></div><figcaption>Set up</figcaption></figure>
+    <figure><div class="shot pad"><div class="ph-fallback" aria-hidden="true"><svg viewBox="0 0 100 30"><polyline fill="none" stroke="currentColor" stroke-width=".8" points="0,9 25,7 50,11 75,8 100,10"/><polyline fill="none" stroke="currentColor" stroke-width=".8" stroke-opacity=".5" points="0,21 25,19 50,23 75,20 100,22"/></svg><b>iPad · Splitter</b><span>Voice and music stems</span></div><img src="assets/screens/ipad-3.jpg" alt="iPad: voice and music tracks with volume, mute, speed and pitch" loading="lazy"></div><figcaption>Voice / Music splitter</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="pricing" class="alt"><div class="wrap">
+  <div class="center">
+    <p class="kicker reveal">Pricing</p>
+    <h2 class="reveal">Start free. Go Pro when it matters.</h2>
+    <p class="sub reveal">The free plan is fully functional for short clips. Pro removes every limit — and costs less than a single month of most cloud tools.</p>
+  </div>
+  <div class="pricing">
+    <div class="plan reveal"><h3>Free</h3><div class="p">$0</div><p class="d">Try it on real recordings</p>
+      <ul><li>1 AI model (Quick Clean)</li><li>Files up to 2 minutes</li><li>Watch a short ad per cleaning</li><li>Presets, compare, trim &amp; gain</li><li>Export M4A or video</li></ul></div>
+    <div class="plan best reveal"><span class="badge">MOST POPULAR</span><h3>Pro Yearly</h3><div class="p">$9.99<small> / year</small></div><p class="d">Less than $0.85 a month</p>
+      <ul><li>All AI models, including new ones</li><li>No ads</li><li>No length limit</li><li>Batch processing</li><li>Lossless WAV &amp; FLAC export</li></ul></div>
+    <div class="plan reveal"><h3>Pro Lifetime</h3><div class="p">$14.99</div><p class="d">Pay once, keep forever</p>
+      <ul><li>Everything in Pro</li><li>No subscription</li><li>All models, no ads, no limits</li><li>Batch &amp; lossless export</li></ul></div>
+  </div>
+  <p class="fine reveal">Prices in USD; local prices vary by App Store region. The yearly plan renews automatically unless turned off at least 24 hours before the end of the period. See <a href="terms/">Terms of Use</a>.</p>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:860px">
+  <p class="kicker reveal">FAQ</p>
+  <h2 class="reveal">Questions, answered.</h2>
+  <details><summary>Is my audio uploaded anywhere?</summary><p>No. All cleaning and voice separation happens on your iPhone or iPad. The only network traffic is downloading AI models (from Hugging Face or GitHub), App Store purchases, and — on the free plan — the ads. Your recordings are never sent.</p></details>
+  <details><summary>What kinds of noise can it remove?</summary><p>Steady and unsteady background noise: air conditioning, fans, hum, hiss, traffic, wind, crowd chatter, keyboard clicks, and some room echo. For music under speech, use the Voice / Music splitter instead.</p></details>
+  <details><summary>Does it work with videos?</summary><p>Yes. Import a video from Photos or Files, clean it, and export the same video with the cleaned soundtrack. You can also export just the audio.</p></details>
+  <details><summary>Which model should I use?</summary><p>Start with the default. Use Studio Voice for natural-sounding speech and very noisy scenes, Soft Clean when you only want a light touch, and Voice Splitter when music is behind a voice. The <a href="guide/#models">guide</a> has a full comparison.</p></details>
+  <details><summary>What's the difference between the free plan and Pro?</summary><p>Free includes one model, files up to 2 minutes, and a short rewarded ad before each cleaning. Pro (yearly or lifetime) unlocks every model, removes ads and the length limit, and adds batch processing and lossless WAV/FLAC export.</p></details>
+  <details><summary>Which devices are supported?</summary><p>iPhone and iPad running iOS / iPadOS 18 or later. Newer devices process faster, but every supported device runs every model.</p></details>
+  <details><summary>How do I restore or cancel a purchase?</summary><p>Restore from the Pro screen in the app. Manage or cancel the yearly subscription in iPhone Settings → your name → Subscriptions. More help on the <a href="support/">support page</a>.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="final reveal">
+    <h2>Make every recording sound intentional.</h2>
+    <p class="sub" style="margin:0 auto 6px">Free to download. 100% on-device.</p>
+    <div class="cta">
+      <a class="appstore" href="#app-store" aria-label="Download ClearVoice AI on the App Store">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.2 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.5-1-2.5-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
+        <span><small>Download on the</small><b>App Store</b></span>
+      </a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="brand" href="./"><img src="assets/favicon.svg" alt="" width="30" height="30">ClearVoice AI</a><span class="sp"></span>
+  <a href="guide/">User guide</a><a href="support/">Support</a><a href="privacy/">Privacy</a><a href="terms/">Terms</a><a href="attribution/">Attribution</a><a href="mailto:codedesigndev@gmail.com">codedesigndev@gmail.com</a>
+  <span class="legal">© 2026 Tai Pham. Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc. App Store is a service mark of Apple Inc.</span>
+</div></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>

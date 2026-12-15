@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open-source attribution — ClearVoice AI</title>
+<meta name="description" content="Open-source software and AI models used in ClearVoice AI, with licenses.">
+<link rel="canonical" href="https://taipham1803.github.io/clearvoice-ai-releases/attribution/">
+<meta name="theme-color" content="#0B0F14">
+<meta property="og:title" content="Open-source attribution — ClearVoice AI">
+<meta property="og:image" content="https://taipham1803.github.io/clearvoice-ai-releases/assets/og.jpg">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Primary"><div class="wrap"><a class="brand" href="../"><img src="../assets/favicon.svg" alt="" width="30" height="30">ClearVoice AI</a><div class="links"><a href="../guide/">Guide</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a></div></div></nav>
+<main class="doc" id="main">
+<p class="kicker">Credits</p>
+<h1>Open-source attribution</h1>
+<p class="muted">ClearVoice AI is built on outstanding open research and open-source software. Thank you to every author and contributor below. Full license texts are also included in the app (Settings → Acknowledgements).</p>
+
+<h2>AI models</h2>
+
+<div class="lic">
+  <h3>GTCRN <span class="chip">MIT</span></h3>
+  <p>Grouped Temporal Convolutional Recurrent Network — an ultra-lightweight speech enhancement model. © Xiaobin Rong and contributors.</p>
+  <p><a href="https://github.com/Xiaobin-Rong/gtcrn">github.com/Xiaobin-Rong/gtcrn</a></p>
+</div>
+
+<div class="lic">
+  <h3>DeepFilterNet3 / libDF <span class="chip">MIT OR Apache-2.0</span></h3>
+  <p>Low-complexity full-band speech enhancement with deep filtering, and its Rust signal-processing library. © Hendrik Schröter and contributors. Used under the MIT license (dual-licensed MIT or Apache-2.0).</p>
+  <p><a href="https://github.com/Rikorose/DeepFilterNet">github.com/Rikorose/DeepFilterNet</a></p>
+</div>
+
+<div class="lic">
+  <h3>GTCRN (VCTK-DEMAND weights) <span class="chip">MIT</span></h3>
+  <p>The "Soft Clean" model uses GTCRN weights trained on the VCTK corpus (CC BY 4.0, Centre for Speech Technology Research, University of Edinburgh) mixed with DEMAND noise recordings (CC BY-SA 3.0, Thiemann, Ito and Vincent). © Xiaobin Rong and contributors.</p>
+  <p><a href="https://github.com/Xiaobin-Rong/gtcrn">github.com/Xiaobin-Rong/gtcrn</a></p>
+</div>
+
+<div class="lic">
+  <h3>Hybrid Transformer Demucs <span class="chip">MIT</span></h3>
+  <p>This product uses Hybrid Transformer Demucs by Meta Platforms, Inc., licensed under the MIT License. The "Voice Splitter" model is a Core ML conversion of HTDemucs.</p>
+  <p>Défossez, A. (2021). Hybrid Spectrogram and Waveform Source Separation. Proceedings of the ISMIR 2021 Workshop on Music Source Separation.<br>Rouard, S., Massa, F., &amp; Défossez, A. (2023). Hybrid Transformers for Music Source Separation. ICASSP 2023.</p>
+  <p><a href="https://github.com/facebookresearch/demucs">github.com/facebookresearch/demucs</a></p>
+</div>
+
+<h2>Software libraries</h2>
+
+<div class="lic">
+  <h3>tract <span class="chip">MIT / Apache-2.0</span></h3>
+  <p>Tiny, no-nonsense, self-contained neural network inference engine in Rust. © Sonos, Inc. and contributors.</p>
+  <p><a href="https://github.com/sonos/tract">github.com/sonos/tract</a></p>
+</div>
+
+<div class="lic">
+  <h3>rubato <span class="chip">MIT</span></h3>
+  <p>Asynchronous and synchronous audio sample-rate conversion in Rust. © Henrik Enquist and contributors.</p>
+  <p><a href="https://github.com/HEnquist/rubato">github.com/HEnquist/rubato</a></p>
+</div>
+
+<div class="lic">
+  <h3>realfft <span class="chip">MIT / Apache-2.0</span></h3>
+  <p>Real-to-complex and complex-to-real FFT wrapper for RustFFT. © Henrik Enquist and contributors.</p>
+  <p><a href="https://github.com/HEnquist/realfft">github.com/HEnquist/realfft</a></p>
+</div>
+
+<h2>Acknowledgements</h2>
+<div class="callout ind"><p>The audio processing pipeline in ClearVoice AI was inspired by <b>HarmoChrono</b> by vovanphuc, whose code is licensed under the Apache License 2.0: <a href="https://github.com/vovanphuc/HarmoChrono">github.com/vovanphuc/HarmoChrono</a>. Thank you for sharing your work.</p></div>
+
+<h2>License texts</h2>
+<h3>MIT License</h3>
+<pre>Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.</pre>
+<h3>Apache License 2.0</h3>
+<p>The full text of the Apache License, Version 2.0 is available at <a href="https://www.apache.org/licenses/LICENSE-2.0">apache.org/licenses/LICENSE-2.0</a>. Components used under Apache-2.0 are provided on an "AS IS" basis, without warranties or conditions of any kind.</p>
+
+<p class="muted" style="margin-top:40px">Spotted a missing credit? Email <a href="mailto:codedesigndev@gmail.com">codedesigndev@gmail.com</a> and we'll fix it right away.</p>
+</main>
+<footer><div class="wrap"><span>© 2026 Tai Pham</span><span class="sp"></span><a href="../">Home</a><a href="../guide/">Guide</a><a href="../support/">Support</a><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a></div></footer>
+</body>
+</html>
